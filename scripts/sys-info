@@ -11,5 +11,8 @@ uname -o
 # 1. Print out the current username. You can use the `whoami` command.
 # 2. Print out the current hostname of the machine. You can use the `hostname` or `uname -n` command.
 
+whoami
+hostname
+
 echo ""
 echo "--- End of Info ---"
